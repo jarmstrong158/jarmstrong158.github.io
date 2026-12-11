@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "threads": {
     "mcp": {
       "label": "MCP & agent infrastructure",
@@ -795,6 +795,7 @@
         0
       ],
       [
+        0,
         0,
         0,
         0,
