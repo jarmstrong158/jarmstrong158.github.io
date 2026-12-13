@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "threads": {
     "mcp": {
       "label": "MCP & agent infrastructure",
@@ -323,18 +323,9 @@
     "total_year": 1443
   },
   "heatmap": {
-    "start": "2025-12-07",
+    "start": "2025-12-14",
     "max": 88,
     "weeks": [
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
       [
         0,
         0,
@@ -801,6 +792,9 @@
         0,
         0,
         0,
+        0
+      ],
+      [
         0
       ]
     ]
