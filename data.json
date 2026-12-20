@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "threads": {
     "mcp": {
       "label": "MCP & agent infrastructure",
@@ -254,7 +254,7 @@
       "metric": "phone as a full peer",
       "featured": false,
       "date": "2026-07-08",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "language": "TypeScript",
       "stars": 1,
       "url": "https://github.com/jarmstrong158/agentsync-remote"
@@ -266,7 +266,7 @@
       "metric": "5 servers live on the official MCP registry",
       "featured": true,
       "date": "2026-07-08",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/jarmstrong158/Xylem"
@@ -323,18 +323,9 @@
     "total_year": 1443
   },
   "heatmap": {
-    "start": "2025-12-14",
+    "start": "2025-12-21",
     "max": 88,
     "weeks": [
-      [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
       [
         0,
         0,
@@ -801,6 +792,9 @@
         0,
         0,
         0,
+        0
+      ],
+      [
         0
       ]
     ]
